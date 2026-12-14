@@ -1,6 +1,12 @@
 # Final-Project
 
-### Video link - https://youtu.be/tBxWcyT6jqw
+## Video
+
+[Watch the 3-minute brief](https://youtu.be/tBxWcyT6jqw)
+
+## Q&A
+
+Questions and answers are in the [Issues tab](../../issues).
 
 # How Far Ahead Can We See? Forecasting Hours Worked per Worker in Rich Countries
 
